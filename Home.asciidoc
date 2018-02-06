@@ -1,0 +1,3 @@
+Welcome to the TrainingReactNative wiki!
+1. Khởi tạo project 
+react-native init Hello
